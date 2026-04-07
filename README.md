@@ -24,7 +24,7 @@ Primarily a **backend developer**, comfortable with APIs, databases, and distrib
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,c,cpp,js,py,dart,flutter,spring,firebase,mysql,redis,maven,fastapi,neovim,eclipse,idea,kafka,arduino,bots,git,github,postman,kubernetes,docker,aws,apple,linux,ubuntu,windows,raspberrypi" />
+    <img src="https://skillicons.dev/icons?i=java,cpp,js,py,dart,flutter,spring,firebase,mysql,redis,maven,fastapi,graphql,neovim,eclipse,idea,kafka,arduino,bots,git,github,postman,kubernetes,docker,aws,apple,linux,ubuntu,windows,raspberrypi" />
 	  
   </a>
 </p>
