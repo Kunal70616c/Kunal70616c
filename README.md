@@ -2,11 +2,6 @@
   <img src="banner2.gif" style="width: 100%" />
 </p>
 
-```text
-┌─────────────────────────────────────────────────────────────────────────────┐
-│  [POST-MORTEM]  In loving memory of the weekend I thought I’d have.         │
-└─────────────────────────────────────────────────────────────────────────────┘
-```
 
 ## `Kunal Pal` // *Software Engineer*
 
@@ -23,10 +18,10 @@ away_from_screen:
   - Taking electronics apart until they stop working
   - Occasionally disappearing to places where alerts can't find me
 ```
-  
-[<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">](mailto:kunal.cs.dev@outlook.com)
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/kunal70616c/)
 
+<p align="center">
+  <code>[ARSENAL]  Everything required to keep production on life support.</code>
+</p>
 <p align="center">
   <img src="line.gif" style="width: 100%" />
 </p>
