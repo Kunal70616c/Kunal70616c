@@ -2,23 +2,27 @@
   <img src="banner2.gif" style="width: 100%" />
 </p>
 
-### Hi 👋
+```text
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  [POST-MORTEM]  In loving memory of the weekend I thought I’d have.         │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
 
-I'm **Kunal Pal**, a developer who believes bugs should be handled quietly, efficiently, and without mercy 🐞⚔️. Lately that also includes the bugs I wrote myself, which is a growing category.
+## `Kunal Pal` // *Software Engineer*
 
-I enjoy building systems that actually work, the kind that survive real users, real traffic, and real production issues. My foundation is **Java, Spring Boot, and microservices**. Lately I've also been moving data through **ETL pipelines** at work, which is basically moving rows from one database to another and calling it a career. 🚚
+I spend my days quietly murdering bugs in production, slowly coming to terms with the fact that I am both the **detective** and the **serial killer**. Between building **ETL pipelines** that keep data from rotting in silos and wrangling **cloud infrastructure** so things actually stay online, I’m mostly keeping real systems from flatlining while everyone else tries to tape an *"Agentic AI"* wrapper onto a `for` loop. 
 
-When I'm not doing that, I'm sharpening the **DevOps** side: health-checkers, containers, Kubernetes, and a certification roadmap longer than my attention span. YAML has taught me humility. Indentation is a personality test, and I keep failing it. 📜
+> *And no, an LLM isn't going to fix your broken architecture.*
 
-Primarily a **backend developer**, comfortable with APIs, databases, and distributed systems. I touch frontend when necessary, with caution. A dashboard only exists in my world if someone needs to see the data I just pumped into Supabase and Redis. 🗄️
+---
 
-### Outside of code 🧩
-
-- 🔧 Building DIY projects and experimenting with things just to see how they work, and occasionally just to see them break
-- ☕ Coffee — non-negotiable
-- 🏋️ Gym to stay disciplined and sane, since my deployments sure aren't
-- 🌍 Traveling to reset, explore, and escape logs for a while
-
+```yaml
+away_from_screen:
+  - Caffeine-dependent
+  - Lifting heavy things to offset existential dread
+  - Taking electronics apart until they stop working
+  - Occasionally disappearing to places where alerts can't find me
+```
   
 [<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">](mailto:kunal.cs.dev@outlook.com)
 [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/kunal70616c/)
